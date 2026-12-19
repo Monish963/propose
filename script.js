@@ -1195,84 +1195,101 @@ async function loadYesCount() {
 
 setTimeout(loadYesCount, 2000);
 // ===============================
-// ❤️ PUBLIC LIKE COUNTER
+// ❤️ DYNAMIC QUOTE LIKE SYSTEM
 // ===============================
 
-async function loadLikes() {
+async function initQuoteLikes(){
 
-    try {
+    const {
+        doc,
+        getDoc,
+        setDoc,
+        updateDoc,
+        increment
+    } = await import(
+        "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js"
+    );
 
-        const { doc, getDoc, setDoc, updateDoc, increment } =
-        await import("https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js");
 
-        const db = await new Promise((resolve) => {
+    const db = await new Promise((resolve)=>{
 
-    if (window.firebaseDB) {
-        resolve(window.firebaseDB);
-    } else {
-        window.addEventListener("firebaseReady", () => {
+        if(window.firebaseDB){
             resolve(window.firebaseDB);
-        }, { once: true });
-    }
-
-});
-
-        console.log("LIKE DB:", db);
-
-        if (!db) {
-            console.log("Firebase DB not available");
-            return;
+        }
+        else{
+            window.addEventListener(
+                "firebaseReady",
+                ()=>{
+                    resolve(window.firebaseDB);
+                },
+                {once:true}
+            );
         }
 
-        const likeRef = doc(db, "likes", "main");
+    });
 
-        const likeSnap = await getDoc(likeRef);
 
-        if (likeSnap.exists()) {
+    const cards = document.querySelectorAll(".quote-card");
 
-            document.getElementById("likeCount").innerText =
-            likeSnap.data().count;
 
-        } else {
+    cards.forEach(async(card)=>{
 
-            await setDoc(likeRef, {
-                count: 0
+
+        const quoteId = card.dataset.id;
+
+        const button = card.querySelector(".like-btn");
+
+        const count = card.querySelector(".likeCount");
+
+
+        if(!quoteId || !button || !count) return;
+
+
+        const likeRef = doc(db,"quotes",quoteId);
+
+
+        const snap = await getDoc(likeRef);
+
+
+        if(snap.exists()){
+
+            count.innerText = snap.data().likes;
+
+        }
+        else{
+
+            await setDoc(likeRef,{
+                likes:0
             });
+
+            count.innerText = 0;
 
         }
 
 
-        document.getElementById("likeBtn").onclick = async function(){
+        button.addEventListener("click",async()=>{
 
-            await updateDoc(likeRef, {
-                count: increment(1)
+
+            await updateDoc(likeRef,{
+                likes: increment(1)
             });
+
 
             const updated = await getDoc(likeRef);
 
-            document.getElementById("likeCount").innerText =
-            updated.data().count;
-
-        };
+            count.innerText =
+            updated.data().likes;
 
 
-    } catch(error){
-
-        console.error("LIKE ERROR:", error);
-
-    }
-
-}
+        });
 
 
-loadLikes();
-const likeBtnTest = document.getElementById("likeBtn");
-
-console.log("LIKE BUTTON CHECK:", likeBtnTest);
-
-if (likeBtnTest) {
-    likeBtnTest.addEventListener("click", () => {
-        console.log("❤️ Like Button Clicked");
     });
+
 }
-console.log("Like Script Loaded");
+
+
+initQuoteLikes();
+
+
+
