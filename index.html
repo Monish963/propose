@@ -1,0 +1,1060 @@
+@@ -1,630 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<html lang="en" data-theme="candlelight">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JCFNW5SG8S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JCFNW5SG8S');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="8SmbWiKpvBrF3GfgV0ZL-6rDsmcAYqTAN8JLE1QChWY" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4323227379176677"
+     crossorigin="anonymous"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff4d6d" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Create a beautiful romantic proposal website to express your feelings and ask your special question in a unique way. ❤️">
+
+<meta name="keywords" content="love proposal, romantic website, propose online, will you be mine">
+
+<meta name="author" content="Monish">
+  <title>Propose143 ❤️ | Will You Be Mine? - Romantic Proposal Website</title>
+  <meta property="og:title" content="Will You Be Mine? ❤️">
+<meta property="og:description" content="A special romantic proposal just for you ❤️">
+<meta property="og:image" content="https://propose143.vercel.app/proposal-heart.png">
+<meta property="og:url" content="https://propose143.vercel.app/">
+<meta property="og:type" content="website">
+  <link rel="canonical" href="https://propose143.vercel.app/">
+  <!-- Romantic Google Fonts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday! — A Special Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-light">
+  <!-- Preloader Screen -->
+  <div id="loader" class="loader-screen">
+    <div class="loader-content">
+      <div class="beating-heart-loader">
+        <svg viewBox="0 0 100 100" class="heart-svg-loader">
+          <path d="M50,88.5 C50,88.5 10,60 10,34 C10,20 21,10 35,10 C42,10 48,14 50,19 C52,14 58,10 65,10 C79,10 90,20 90,34 C90,60 50,88.5 50,88.5 Z" />
+        </svg>
+        <div class="loader-glow"></div>
+<body>
+  <!-- Subtle cinematic film grain & ambient bokeh background -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bokeh bokeh-1"></div>
+    <div class="bokeh bokeh-2"></div>
+    <div class="bokeh bokeh-3"></div>
+    <div class="bokeh bokeh-4"></div>
+    <div class="garland-lights" id="garlandLights"></div>
+  </div>
+
+  <!-- Full-screen Canvas layers: Floating Balloons (bottom -> top) & Fireworks/Confetti/Sparkles -->
+  <canvas id="balloonCanvas" aria-label="Floating birthday balloons"></canvas>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Entrance Gift Box Reveal -->
+  <div class="gift-overlay" id="giftOverlay" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+    <div class="gift-card">
+      <div class="gift-ribbon-badge">✨ Special Birthday Edition</div>
+      <button type="button" class="gift-box-btn" id="openGiftBtn" aria-label="Open your birthday surprise">
+        <div class="gift-box">
+          <div class="gift-lid">
+            <div class="gift-bow">
+              <span class="bow-loop bow-left"></span>
+              <span class="bow-loop bow-right"></span>
+              <span class="bow-knot"></span>
+            </div>
+            <div class="gift-ribbon-h"></div>
+          </div>
+          <div class="gift-body">
+            <div class="gift-ribbon-v"></div>
+            <div class="gift-shine"></div>
+          </div>
+        </div>
+      </button>
+      <p class="gift-for-label">Prepared especially for</p>
+      <h1 class="gift-title" id="giftTitle">Aarav</h1>
+      <p class="gift-hint">Tap the gift box to unwrap your surprise, fireworks &amp; birthday song</p>
+      <div class="gift-actions">
+        <button type="button" class="btn btn-primary btn-glow" id="openGiftCta">
+          <span>🎁 Open Your Surprise</span>
+        </button>
+        <button type="button" class="btn btn-ghost-light" id="customizeFromGiftBtn">
+          ✏️ Customize First
+        </button>
+      </div>
+      <p class="loader-text">Gathering all my love for you... <span class="sparkle">✨</span></p>
+    </div>
+  </div>
+<header class="top-nav">
+  <div class="logo">
+    ❤️ <span>Propose143</span>
+  </div>
+
+  <nav class="nav-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="quotes.html">💌 Quotes</a>
+    <a href="shayari.html">🌹 Shayari</a>
+    <a href="proposal-ideas.html">💍 Proposal Ideas</a>
+    <a href="love-letters.html">💖 Love Letters</a>
+    <a href="wishes.html">🎂 Wishes</a>
+  </nav>
+</header>
+  <section class="daily-quote">
+
+    <div class="daily-quote-card">
+
+        <h2>✨ Quote of the Day</h2>
+
+        <p id="dailyQuote">
+            Love is the most beautiful feeling in the world. ❤️
+        </p>
+
+        <span class="quote-author">— Propose143 ❤️</span>
+
+        <div class="daily-quote-buttons">
+
+            <button id="copyQuoteBtn">📋 Copy</button>
+             
+            <button id="shareQuoteBtn">📤 Share</button> 
+
+  <!-- Top Floating Controls -->
+  <header class="top-bar">
+    <div class="brand-pill">
+      <span class="brand-dot"></span>
+      <span id="topCelebrateLabel">Birthday Celebration</span>
+    </div>
+
+</section>
+  <!-- Background Canvas for Floating Heart Particles -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Foreground Canvas for Confetti & Fireworks -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Floating Cursor Trail Canvas -->
+  <canvas id="cursor-canvas"></canvas>
+
+  <!-- Top Floating Controls (Music, Theme, Customize) -->
+  <header class="top-nav">
+    <div class="nav-pill glassmorphic">
+      <!-- Music Control -->
+      <button id="music-btn" class="nav-btn" title="Toggle Romantic Music" aria-label="Toggle Romantic Music">
+        <span class="icon" id="music-icon">🎵</span>
+        <span class="music-wave" id="music-wave">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="btn-tooltip">Music: Off</span>
+      </button>
+    <div class="top-actions">
+      <div class="music-pill" id="musicPill">
+        <button type="button" class="icon-btn" id="musicToggleBtn" title="Play or pause birthday song" aria-label="Toggle birthday song">
+          <span class="music-bars" id="musicBars" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span class="music-btn-text" id="musicBtnText">Music On</span>
+        </button>
+        <select id="songVoiceSelect" class="voice-select" aria-label="Song instrument">
+          <option value="piano">🎹 Warm Piano</option>
+          <option value="musicbox">🎵 Music Box</option>
+          <option value="custom" id="customVoiceOption" hidden>🎧 Custom Song</option>
+        </select>
+      </div>
+
+      <!-- Theme Switcher (Light / Dark) -->
+      <button id="theme-btn" class="nav-btn" title="Toggle Day / Starlight Mode" aria-label="Toggle Theme">
+        <span class="icon" id="theme-icon">🌙</span>
+        <span class="btn-tooltip">Starlight Mode</span>
+      <button type="button" class="btn btn-soft" id="fireworksBtn" title="Launch sky fireworks">
+        🎆 Fireworks
+      </button>
+
+      <!-- Personalize Name Modal Trigger -->
+      <button id="customize-btn" class="nav-btn" title="Personalize Names" aria-label="Personalize Names">
+        <span class="icon">✏️</span>
+        <span class="btn-tooltip">Personalize</span>
+      <button type="button" class="btn btn-soft" id="celebrateBtn" title="Launch confetti & cheers">
+        🎉 Confetti
+      </button>
+      <button type="button" class="btn btn-primary" id="openCustomizerBtn">
+        ✨ Customize
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Scroll Container -->
+  <main class="main-wrapper">
+
+    <!-- ==============================================
+         SECTION 1: LANDING PAGE
+         ============================================== -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-container glassmorphic-card">
+        <div class="romantic-badge">
+          <span class="badge-icon">💌</span>
+          <span class="badge-text">A special message just for you</span>
+        </div>
+  <!-- Main Celebration Stage -->
+  <main class="stage" id="mainStage">
+    <section class="hero-header">
+      <div class="milestone-badge" id="milestoneBadge">✨ Celebrating Your Special Day</div>
+      <h2 class="hero-kicker">Happy Birthday,</h2>
+      <h1 class="hero-name" id="displayName">Aarav</h1>
+
+      <!-- Trending Spotify-style Live Lyrics Pill -->
+      <div class="lyrics-pill" id="lyricsPill" aria-live="polite">
+        <span class="lyrics-disc" aria-hidden="true">💿</span>
+        <span class="lyrics-text" id="liveLyricsText">Tap Music On to sing along ♪</span>
+      </div>
+
+        <!-- Romantic Typewriter Heading -->
+        <h1 class="hero-title">
+          <span id="typewriter-text"></span><span class="typing-cursor">|</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          From the day you entered my life, every moment has become a little brighter, sweeter, and more unforgettable.
+        </p>
+
+        <!-- Glowing Start Button -->
+        <div class="hero-cta">
+          <button id="start-btn" class="btn-glow-romantic">
+            <span class="btn-content">
+              <span>Open My Heart</span>
+              <span class="btn-heart">❤️</span>
+            </span>
+            <span class="btn-shimmer"></span>
+          </button>
+      <!-- Trending Live Life Stats Counter (shown when Birthdate is entered) -->
+      <div class="life-stats" id="lifeStats" hidden>
+        <div class="stat-chip"><strong id="statYears">0</strong><span>Years</span></div>
+        <div class="stat-chip"><strong id="statDays">0</strong><span>Days</span></div>
+        <div class="stat-chip"><strong id="statHours">0</strong><span>Hours</span></div>
+        <div class="stat-chip"><strong id="statSeconds">0</strong><span>Seconds Shining</span></div>
+      </div>
+
+      <p class="hero-tip">Tip: Tap any floating balloon to pop it! 🎈 Move cursor for magic sparkles ✨</p>
+    </section>
+
+    <section class="celebration-grid">
+      <!-- Left Column: Photo Showcase with Trending Frame Styles + Memory Strip -->
+      <div class="photo-column">
+        <div class="polaroid-wrap frame-polaroid" id="polaroidTilt">
+          <div class="tape tape-top"></div>
+          <figure class="polaroid-card">
+            <div class="polaroid-frame" id="photoTrigger" title="Click to add or change photo">
+              <img id="mainPhotoImg" alt="Birthday person portrait" hidden />
+              <div class="photo-placeholder" id="photoPlaceholder">
+                <div class="placeholder-art" aria-hidden="true">📸</div>
+                <p class="placeholder-title">Add Birthday Photo</p>
+                <p class="placeholder-sub">Click here or open Customize to upload a photo</p>
+              </div>
+              <div class="photo-overlay-hint">📷 Change Photo</div>
+            </div>
+            <figcaption class="polaroid-caption">
+              <span class="caption-name" id="polaroidCaption">Our Star, Aarav ✨</span>
+              <span class="caption-date" id="polaroidDate"></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="scroll-hint">
+          <span>Scroll to begin our journey</span>
+          <div class="mouse-icon">
+            <div class="wheel"></div>
+          </div>
+        <!-- Quick Frame Style Switcher Pills -->
+        <div class="frame-switcher" id="frameSwitcher" role="group" aria-label="Photo frame style">
+          <button type="button" class="frame-pill active" data-frame="polaroid">Polaroid</button>
+          <button type="button" class="frame-pill" data-frame="arch">Editorial Arch</button>
+          <button type="button" class="frame-pill" data-frame="film">35mm Film</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 2: STORY SECTION (MEMORY CARDS)
+         ============================================== -->
+    <section id="story" class="section story-section">
+      <div class="story-header text-center">
+        <span class="section-tag">Our Beautiful Moments</span>
+        <h2 class="section-title">The Story of Us <span class="gold-gradient">✨</span></h2>
+        <p class="section-desc">
+          Every memory we share is a chapter in the most romantic story ever written.
+        </p>
+        <!-- Optional Memory Photos Strip -->
+        <div class="memory-strip" id="memoryStrip" hidden></div>
+      </div>
+
+      <div class="memory-grid">
+        <!-- Card 1 -->
+        <div class="memory-card glassmorphic-card" data-card="1">
+          <div class="card-pin">📌</div>
+          <div class="card-visual">
+            <!-- Cute SVG: First Sight / Meeting -->
+            <svg viewBox="0 0 300 200" class="memory-svg" aria-label="First Sight Illustration">
+              <defs>
+                <linearGradient id="grad-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffe5ec"/>
+                  <stop offset="100%" stop-color="#ffb3c1"/>
+                </linearGradient>
+                <linearGradient id="grad-heart" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ff4d6d"/>
+                  <stop offset="100%" stop-color="#c9184a"/>
+                </linearGradient>
+              </defs>
+              <rect width="300" height="200" rx="16" fill="url(#grad-sky)"/>
+              <!-- Romantic soft clouds & stars -->
+              <circle cx="50" cy="50" r="18" fill="#fff" opacity="0.6"/>
+              <circle cx="70" cy="45" r="24" fill="#fff" opacity="0.6"/>
+              <circle cx="230" cy="60" r="20" fill="#fff" opacity="0.6"/>
+              <circle cx="250" cy="52" r="26" fill="#fff" opacity="0.6"/>
+              <!-- Sparkling Stars -->
+              <polygon points="150,25 153,33 162,35 155,40 157,48 150,43 143,48 145,40 138,35 147,33" fill="#ffd700"/>
+              <!-- Couple Silhouettes under moonlight -->
+              <circle cx="150" cy="110" r="45" fill="#fff" opacity="0.75"/>
+              <!-- Boy silhouette -->
+              <circle cx="132" cy="115" r="14" fill="#590d22"/>
+              <path d="M120,150 C120,132 144,132 144,150 Z" fill="#590d22"/>
+              <!-- Girl silhouette with cute ponytail -->
+              <circle cx="168" cy="117" r="13" fill="#800f2f"/>
+              <path d="M155,150 C155,134 180,134 180,150 Z" fill="#800f2f"/>
+              <circle cx="180" cy="120" r="6" fill="#800f2f"/>
+              <!-- Heart between them -->
+              <path class="pulsing-svg-heart" d="M150,95 C150,95 142,85 137,89 C132,93 133,101 150,110 C167,101 168,93 163,89 C158,85 150,95 150,95 Z" fill="url(#grad-heart)"/>
+            </svg>
+      <!-- Right Column: Heartfelt Wish Card & Interactive Cake -->
+      <div class="wish-column">
+        <article class="wish-card">
+          <div class="wish-card-header">
+            <span class="wax-seal" aria-hidden="true">💛</span>
+            <div>
+              <p class="wish-label">A Heartfelt Note</p>
+              <h3 class="wish-heading" id="wishHeading">Wishing You Pure Joy</h3>
+            </div>
+          </div>
+          <div class="card-content">
+            <span class="memory-number">Chapter 01</span>
+            <h3 class="memory-title">The First Spark</h3>
+            <p class="memory-text">
+              The very first time I talked to you, time seemed to stand still. Little did I know, my whole world was about to change for the better.
+            </p>
+            <div class="memory-tag">"Love at first conversation"</div>
+          <p class="wish-message" id="displayMessage">
+            May your birthday be filled with warm laughter, unforgettable moments, and every dream your heart holds close. Here's to another bright and wonderful year ahead!
+          </p>
+          <div class="wish-footer-row">
+            <button type="button" class="hug-btn" id="sendHugBtn">
+              <span>🥂 Send Birthday Cheer</span>
+              <span class="hug-badge" id="hugCount">1</span>
+            </button>
+            <div class="wish-footer">
+              <span class="wish-from-label">With warm wishes,</span>
+              <span class="wish-sender" id="displaySender">Your Friends &amp; Family</span>
+            </div>
+          </div>
+        </div>
+        </article>
+
+        <!-- Card 2 -->
+        <div class="memory-card glassmorphic-card" data-card="2">
+          <div class="card-pin">📌</div>
+          <div class="card-visual">
+            <!-- Cute SVG: Cozy Coffee & Endless Laughs -->
+            <svg viewBox="0 0 300 200" class="memory-svg" aria-label="Coffee & Conversations">
+        <!-- Interactive Birthday Cake with Lit Candles -->
+        <div class="cake-card">
+          <div class="cake-stage" id="cakeStage" aria-label="Interactive birthday cake with lit candles">
+            <svg class="cake-svg" viewBox="0 0 320 220" role="img" aria-label="Birthday cake">
+              <defs>
+                <linearGradient id="grad-warm" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fff0f3"/>
+                  <stop offset="100%" stop-color="#ffccd5"/>
+                <linearGradient id="plateGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#e9dfd3" />
+                  <stop offset="50%" stop-color="#fffaf3" />
+                  <stop offset="100%" stop-color="#ddd1c2" />
+                </linearGradient>
+              </defs>
+              <rect width="300" height="200" rx="16" fill="url(#grad-warm)"/>
+              <!-- Coffee Cups with Heart Steam -->
+              <!-- Cup 1 (Pink) -->
+              <rect x="95" y="95" width="46" height="42" rx="10" fill="#ff758f"/>
+              <path d="M141,105 C152,105 152,122 141,125" fill="none" stroke="#ff758f" stroke-width="6" stroke-linecap="round"/>
+              <!-- Cup 2 (Creamy Gold) -->
+              <rect x="155" y="95" width="46" height="42" rx="10" fill="#d4af37"/>
+              <path d="M155,105 C144,105 144,122 155,125" fill="none" stroke="#d4af37" stroke-width="6" stroke-linecap="round"/>
+              <!-- Saucers -->
+              <ellipse cx="118" cy="140" rx="30" ry="7" fill="#ff4d6d" opacity="0.4"/>
+              <ellipse cx="178" cy="140" rx="30" ry="7" fill="#c99700" opacity="0.4"/>
+              <!-- Steaming Hearts -->
+              <path class="steam-float" d="M118,85 C118,85 112,78 108,82 C104,86 105,92 118,98 C131,92 132,86 128,82 C124,78 118,85 118,85 Z" fill="#ff4d6d"/>
+              <path class="steam-float delay-1" d="M178,80 C178,80 172,73 168,77 C164,81 165,87 178,93 C191,87 192,81 188,77 C184,73 178,80 178,80 Z" fill="#d4af37"/>
+              <!-- Sparkles -->
+              <circle cx="80" cy="65" r="4" fill="#ffb703"/>
+              <circle cx="220" cy="70" r="5" fill="#ff758f"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="memory-number">Chapter 02</span>
+            <h3 class="memory-title">Endless Conversations</h3>
+            <p class="memory-text">
+              Hours felt like seconds whenever we talked. Sharing silly jokes, late-night secrets, and laughing until our stomachs hurt.
+            </p>
+            <div class="memory-tag">"My favorite person to talk to"</div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="memory-card glassmorphic-card" data-card="3">
+          <div class="card-pin">📌</div>
+          <div class="card-visual">
+            <!-- Cute SVG: Starlight & Night Walks -->
+            <svg viewBox="0 0 300 200" class="memory-svg" aria-label="Starlight Adventure">
+              <defs>
+                <linearGradient id="grad-night" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#2b0938"/>
+                  <stop offset="100%" stop-color="#590d22"/>
+                <linearGradient id="spongeBottom" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f2b8a2" />
+                  <stop offset="45%" stop-color="#f9d5c6" />
+                  <stop offset="100%" stop-color="#e39c84" />
+                </linearGradient>
+              </defs>
+              <rect width="300" height="200" rx="16" fill="url(#grad-night)"/>
+              <!-- Golden Crescent Moon -->
+              <path d="M70,40 A25,25 0 1 0 95,85 A30,30 0 1 1 70,40 Z" fill="#ffd700"/>
+              <!-- Twinkling Stars -->
+              <circle cx="140" cy="45" r="2" fill="#fff" class="twinkle-star"/>
+              <circle cx="180" cy="35" r="2.5" fill="#ffd700" class="twinkle-star delay-1"/>
+              <circle cx="230" cy="60" r="2" fill="#fff" class="twinkle-star delay-2"/>
+              <circle cx="260" cy="40" r="3" fill="#ffccd5" class="twinkle-star"/>
+              <circle cx="120" cy="80" r="1.5" fill="#fff"/>
+              <!-- Hill silhouette -->
+              <path d="M0,170 Q150,130 300,170 L300,200 L0,200 Z" fill="#1f0724"/>
+              <!-- Street Lamp with Warm Light -->
+              <line x1="210" y1="100" x2="210" y2="175" stroke="#d4af37" stroke-width="4"/>
+              <polygon points="202,100 218,100 222,90 198,90" fill="#ffd700"/>
+              <circle cx="210" cy="98" r="16" fill="#ffd700" opacity="0.4"/>
+              <!-- Couple holding hands under the lantern -->
+              <circle cx="160" cy="142" r="10" fill="#ff758f"/>
+              <path d="M152,175 C152,157 168,157 168,175 Z" fill="#ff758f"/>
+              <circle cx="185" cy="144" r="9" fill="#ffb3c1"/>
+              <path d="M178,175 C178,160 192,160 192,175 Z" fill="#ffb3c1"/>
+              <!-- Joined arms -->
+              <path d="M165,160 Q174,166 181,161" stroke="#ffccd5" stroke-width="3" fill="none"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="memory-number">Chapter 03</span>
+            <h3 class="memory-title">Adventures Under the Stars</h3>
+            <p class="memory-text">
+              Every little walk, every shared silence, and every glance felt like pure stardust. In you, I found my calm and my sweetest adventure.
+            </p>
+            <div class="memory-tag">"Every moment with you is magic"</div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="memory-card glassmorphic-card" data-card="4">
+          <div class="card-pin">📌</div>
+          <div class="card-visual">
+            <!-- Cute SVG: The Heart Choice / Love Letter -->
+            <svg viewBox="0 0 300 200" class="memory-svg" aria-label="The Realization of Love">
+              <defs>
+                <linearGradient id="grad-letter" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffccd5"/>
+                  <stop offset="100%" stop-color="#ff758f"/>
+                <linearGradient id="spongeTop" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#f8d4ba" />
+                  <stop offset="50%" stop-color="#ffeadd" />
+                  <stop offset="100%" stop-color="#ebb698" />
+                </linearGradient>
+                <linearGradient id="frostingGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fffdf9" />
+                  <stop offset="100%" stop-color="#f5e6dc" />
+                </linearGradient>
+                <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(255, 210, 90, 0.75)" />
+                  <stop offset="100%" stop-color="rgba(255, 160, 40, 0)" />
+                </radialGradient>
+              </defs>
+              <rect width="300" height="200" rx="16" fill="url(#grad-letter)"/>
+              <!-- Love Envelope -->
+              <rect x="75" y="70" width="150" height="95" rx="8" fill="#fff" stroke="#ff4d6d" stroke-width="2"/>
+              <!-- Envelope flap -->
+              <polygon points="75,70 150,125 225,70" fill="#fff0f3" stroke="#ff4d6d" stroke-width="2"/>
+              <polygon points="75,165 150,115 225,165" fill="#ffe5ec" stroke="#ff758f" stroke-width="1.5"/>
+              <!-- Glowing Wax Seal Heart -->
+              <circle cx="150" cy="115" r="18" fill="#c9184a"/>
+              <path d="M150,110 C150,110 144,103 140,106 C136,109 137,115 150,122 C163,115 164,109 160,106 C156,103 150,110 150,110 Z" fill="#fff"/>
+              <!-- Floating little heart sparkles -->
+              <path class="steam-float" d="M100,50 C100,50 95,43 91,46 C87,49 88,54 100,60 C112,54 113,49 109,46 C105,43 100,50 100,50 Z" fill="#ff4d6d"/>
+              <path class="steam-float delay-1" d="M200,45 C200,45 195,38 191,41 C187,44 188,49 200,55 C212,49 213,44 209,41 C205,38 200,45 200,45 Z" fill="#c9184a"/>
+              <circle cx="150" cy="40" r="4" fill="#ffd700"/>
+
+              <ellipse cx="160" cy="202" rx="126" ry="12" fill="rgba(0,0,0,0.14)" />
+              <ellipse cx="160" cy="195" rx="122" ry="14" fill="url(#plateGrad)" />
+              <ellipse cx="160" cy="192" rx="108" ry="10" fill="rgba(255,255,255,0.55)" />
+
+              <path d="M62 135 L62 182 Q160 202 258 182 L258 135 Z" fill="url(#spongeBottom)" />
+              <ellipse cx="160" cy="135" rx="98" ry="14" fill="#fbe4d8" />
+              <path
+                d="M62 135 Q72 156 84 142 Q96 164 110 144 Q126 166 140 145 Q158 168 175 144 Q192 162 208 143 Q226 160 242 142 Q252 152 258 135 Q160 149 62 135 Z"
+                fill="url(#frostingGrad)"
+              />
+
+              <path d="M90 88 L90 132 Q160 148 230 132 L230 88 Z" fill="url(#spongeTop)" />
+              <ellipse cx="160" cy="88" rx="70" ry="11" fill="#fff7f0" />
+              <path
+                d="M90 88 Q102 108 114 95 Q128 114 142 96 Q158 116 174 96 Q190 112 204 95 Q218 106 230 88 Q160 99 90 88 Z"
+                fill="#fffdf9"
+              />
+
+              <circle cx="115" cy="120" r="3" fill="#e86a82" />
+              <circle cx="145" cy="126" r="3" fill="#f0b44c" />
+              <circle cx="178" cy="125" r="3" fill="#6ab7b0" />
+              <circle cx="205" cy="119" r="3" fill="#e86a82" />
+              <circle cx="90" cy="166" r="3.5" fill="#f0b44c" />
+              <circle cx="130" cy="174" r="3.5" fill="#e86a82" />
+              <circle cx="192" cy="173" r="3.5" fill="#779fe5" />
+              <circle cx="228" cy="164" r="3.5" fill="#e86a82" />
+
+              <g class="candle" transform="translate(122, 42)">
+                <rect x="0" y="14" width="10" height="36" rx="3" fill="#ffd166" />
+                <path d="M0 24 L10 19 M0 35 L10 30" stroke="#fff6d6" stroke-width="2.5" />
+                <line x1="5" y1="9" x2="5" y2="14" stroke="#3c2f2f" stroke-width="1.8" />
+                <g class="flame-group">
+                  <circle cx="5" cy="4" r="14" fill="url(#flameGlow)" class="flame-halo" />
+                  <path d="M5 -6 C9 0, 9 8, 5 10 C1 8, 1 0, 5 -6 Z" fill="#ff9f1c" class="flame-outer" />
+                  <path d="M5 -1 C7.2 2.5, 7.2 7.5, 5 9 C2.8 7.5, 2.8 2.5, 5 -1 Z" fill="#fff3b0" class="flame-inner" />
+                </g>
+                <path class="smoke-wisp" d="M5 9 Q0 0 6 -8 Q12 -16 4 -24" fill="none" stroke="rgba(200,200,210,0.65)" stroke-width="2" stroke-linecap="round" />
+              </g>
+
+              <g class="candle" transform="translate(155, 36)">
+                <rect x="0" y="14" width="10" height="40" rx="3" fill="#ef6f8c" />
+                <path d="M0 24 L10 19 M0 35 L10 30 M0 46 L10 41" stroke="#ffd8e2" stroke-width="2.5" />
+                <line x1="5" y1="9" x2="5" y2="14" stroke="#3c2f2f" stroke-width="1.8" />
+                <g class="flame-group">
+                  <circle cx="5" cy="4" r="15" fill="url(#flameGlow)" class="flame-halo" />
+                  <path d="M5 -7 C9.5 0, 9.5 8, 5 10 C0.5 8, 0.5 0, 5 -7 Z" fill="#ff9f1c" class="flame-outer" />
+                  <path d="M5 -1.5 C7.2 2.5, 7.2 7.5, 5 9 C2.8 7.5, 2.8 2.5, 5 -1.5 Z" fill="#fff3b0" class="flame-inner" />
+                </g>
+                <path class="smoke-wisp" d="M5 9 Q10 -1 3 -10 Q-2 -18 6 -27" fill="none" stroke="rgba(200,200,210,0.65)" stroke-width="2" stroke-linecap="round" />
+              </g>
+
+              <g class="candle" transform="translate(188, 42)">
+                <rect x="0" y="14" width="10" height="36" rx="3" fill="#6ec4db" />
+                <path d="M0 24 L10 19 M0 35 L10 30" stroke="#daf6fc" stroke-width="2.5" />
+                <line x1="5" y1="9" x2="5" y2="14" stroke="#3c2f2f" stroke-width="1.8" />
+                <g class="flame-group">
+                  <circle cx="5" cy="4" r="14" fill="url(#flameGlow)" class="flame-halo" />
+                  <path d="M5 -6 C9 0, 9 8, 5 10 C1 8, 1 0, 5 -6 Z" fill="#ff9f1c" class="flame-outer" />
+                  <path d="M5 -1 C7.2 2.5, 7.2 7.5, 5 9 C2.8 7.5, 2.8 2.5, 5 -1 Z" fill="#fff3b0" class="flame-inner" />
+                </g>
+                <path class="smoke-wisp" d="M5 9 Q1 0 7 -9 Q11 -16 5 -25" fill="none" stroke="rgba(200,200,210,0.65)" stroke-width="2" stroke-linecap="round" />
+              </g>
+            </svg>
+          </div>
+          <div class="card-content">
+            <span class="memory-number">Chapter 04</span>
+            <h3 class="memory-title">When I Knew It Was You</h3>
+            <p class="memory-text">
+              There wasn't just one moment; it was in the way you smile, how kind your heart is, and how you make me want to be the best version of myself.
+            </p>
+            <div class="memory-tag">"My heart found its home"</div>
+
+          <div class="cake-controls">
+            <p class="cake-status" id="cakeStatus">Make a wish and blow out the candles for fireworks! ✨</p>
+            <div class="cake-btn-row">
+              <button type="button" class="btn btn-primary" id="blowCandlesBtn">
+                🕯️ Blow Out Candles
+              </button>
+              <button type="button" class="btn btn-soft" id="micBlowBtn" title="Use your microphone to blow out candles">
+                🎤 Blow with Mic
+              </button>
+              <button type="button" class="btn btn-ghost" id="relightCandlesBtn" hidden>
+                🔥 Relight Candles
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Story CTA to Proposal -->
+      <div class="story-cta-wrapper text-center">
+        <p class="story-bridge-text">And now, all those beautiful memories have brought us right here...</p>
+        <button id="goto-proposal-btn" class="btn-glow-romantic">
+          <span>The Most Important Question</span>
+          <span class="btn-heart">💍</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 3: PROPOSAL SECTION (THE BIG QUESTION)
+         ============================================== -->
+    <section id="proposal" class="section proposal-section">
+      <div class="proposal-card glassmorphic-card" id="proposal-box">
+        
+        <!-- Large Beating Central Heart -->
+        <div class="proposal-heart-container">
+          <div class="heart-pulse-halo"></div>
+          <div class="heart-pulse-halo delay-halo"></div>
+          <svg viewBox="0 0 100 100" class="proposal-big-heart" id="big-beating-heart">
+            <defs>
+              <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ff4365"/>
+                <stop offset="50%" stop-color="#ff0055"/>
+                <stop offset="100%" stop-color="#b3003b"/>
+              </linearGradient>
+              <filter id="heartGlow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#ff1a53" flood-opacity="0.6"/>
+              </filter>
+            </defs>
+            <path d="M50,88 C50,88 12,58 12,32 C12,18 23,8 37,8 C44,8 48,12 50,16 C52,12 56,8 63,8 C77,8 88,18 88,32 C88,58 50,88 50,88 Z" 
+                  fill="url(#heartGradient)" filter="url(#heartGlow)"/>
+            <!-- Cute highlight reflection -->
+            <path d="M24,28 C24,20 30,16 38,15 C33,18 30,24 30,30 C30,34 32,38 34,42 C28,38 24,33 24,28 Z" fill="#ffffff" opacity="0.4"/>
+          </svg>
+          <span class="sparkle-orbit orbit-1">✨</span>
+          <span class="sparkle-orbit orbit-2">💖</span>
+          <span class="sparkle-orbit orbit-3">⭐</span>
+    <!-- Viral Trending Interactive Bento Section -->
+    <section class="bento-row">
+      <!-- Card 1: Scratch-to-Reveal Secret Birthday Voucher -->
+      <article class="bento-card scratch-section">
+        <div class="bento-head">
+          <div>
+            <span class="bento-tag">🪙 Viral Surprise</span>
+            <h3>Scratch &amp; Reveal Your Gift</h3>
+          </div>
+          <button type="button" class="btn-mini" id="resetScratchBtn">Reset Foil</button>
+        </div>
+
+        <!-- Proposal Question -->
+        <div class="proposal-text-wrap">
+          <h2 class="proposal-question" id="proposal-headline">
+            Will You Be My <span class="highlight-partner" id="partner-title">Girlfriend</span>? ❤️
+          </h2>
+          <p class="proposal-subtext">
+            My life is so much sweeter, brighter, and happier with you by my side.
+          </p>
+        <p class="bento-sub">Rub the golden foil with your mouse or finger to unlock your secret birthday treat!</p>
+        <div class="scratch-box" id="scratchBox">
+          <div class="scratch-secret">
+            <span class="secret-badge">VIP BIRTHDAY VOUCHER ✨</span>
+            <p class="secret-text" id="scratchRevealText">Dinner &amp; Dessert Treat on Me! 🍕🍦</p>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Scratch off golden foil"></canvas>
+        </div>
+      </article>
+
+      <!-- Card 2: 3D Flip Cards ("3 Things Special About You") -->
+      <article class="bento-card flip-section">
+        <div class="bento-head">
+          <div>
+            <span class="bento-tag">💌 Tap Each Card</span>
+            <h3>3 Reasons You're Unforgettable</h3>
+          </div>
+        </div>
+        <p class="bento-sub">Tap any card to flip and read a special note saved just for today.</p>
+        <div class="flip-grid" id="flipGrid">
+          <button type="button" class="flip-card" data-idx="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-num">01</span>
+                <span class="flip-emoji">✨</span>
+                <span class="flip-cta">Tap to Flip</span>
+              </div>
+              <div class="flip-back">
+                <p id="flipText0">Your smile instantly lights up every room you walk into.</p>
+              </div>
+            </div>
+          </button>
+
+        <!-- Interactive Yes/No Buttons Arena -->
+        <div class="proposal-buttons-arena" id="buttons-arena">
+          <div class="name-box">
+    <input 
+        type="text" 
+        id="visitorName" 
+        placeholder="Enter your name ❤️"
+    >
+</div>
+          <!-- YES BUTTON (Scales dynamically) -->
+          <button id="yes-btn" class="btn-proposal btn-yes">
+            <span class="btn-sparkle">✨</span>
+            <span class="btn-text">💖 Yes, Absolutely!</span>
+            <span class="btn-sparkle">✨</span>
+          <button type="button" class="flip-card" data-idx="1">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-num">02</span>
+                <span class="flip-emoji">🌟</span>
+                <span class="flip-cta">Tap to Flip</span>
+              </div>
+              <div class="flip-back">
+                <p id="flipText1">You make ordinary days feel like the best memories.</p>
+              </div>
+            </div>
+          </button>
+
+          <!-- NO BUTTON (Runs away playfully) -->
+          <button id="no-btn" class="btn-proposal btn-no">
+            <span class="btn-text">😅 No</span>
+          <button type="button" class="flip-card" data-idx="2">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <span class="flip-num">03</span>
+                <span class="flip-emoji">💛</span>
+                <span class="flip-cta">Tap to Flip</span>
+              </div>
+              <div class="flip-back">
+                <p id="flipText2">The kindness and energy you share mean the world to us.</p>
+              </div>
+            </div>
+          </button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+          <!-- Playful Speech Bubble for the escaping "No" button -->
+          <div id="no-speech-bubble" class="speech-bubble hidden">
+            <span id="speech-text">Hey, you can't click that! 😜</span>
+          </div>
+           </div>
+
+<p class="proposal-footer">
+    ✨ Every love story is beautiful,
+    but ours could be my favorite. ❤️
+</p>
+     <div class="yes-counter">
+    ❤️ <span id="yesCount">0</span> People Said Yes
+</div>  
+  <!-- Hidden quick file input for clicking directly on Polaroid -->
+  <input type="file" id="quickPhotoInput" accept="image/*" hidden />
+
+  <!-- Customize Studio Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="studio-drawer" id="studioDrawer" aria-hidden="true" aria-labelledby="studioTitle">
+    <div class="drawer-header">
+      <div>
+        <h2 id="studioTitle">Customize Birthday Card</h2>
+        <p class="drawer-sub">Changes save automatically in your browser</p>
+      </div>
+      <button type="button" class="close-btn" id="closeDrawerBtn" aria-label="Close customizer">✕</button>
+    </div>
+
+        <!-- Escape counter note -->
+        <div class="rejection-counter" id="rejection-counter">
+          <!-- Populated playfully by JS -->
+        </div>
+    <div class="drawer-body">
+      <div class="form-group">
+        <label for="inputName">Birthday Person's Name</label>
+        <input type="text" id="inputName" maxlength="40" placeholder="e.g., Riya, Aarav, Mom" />
+      </div>
+
+        <!-- Partner Switch Pill (Customize on the fly) -->
+        <div class="partner-selector">
+          <span class="selector-label">Addressing:</span>
+          <button class="partner-pill active" data-type="Girlfriend">Girlfriend</button>
+          <button class="partner-pill" data-type="Boyfriend">Boyfriend</button>
+          <button class="partner-pill" data-type="Soulmate">Soulmate</button>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="inputMilestone">Milestone / Badge</label>
+          <input type="text" id="inputMilestone" maxlength="45" placeholder="e.g., Turning 22 ✨" />
+        </div>
+        <div class="form-group">
+          <label for="inputBirthdate">Birthdate (Live Age Counter)</label>
+          <input type="date" id="inputBirthdate" />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================================
+         SECTION 4: SUCCESS / CELEBRATION MODAL SCREEN
+         ============================================== -->
+    <div id="celebration-overlay" class="celebration-overlay hidden">
+      <div class="celebration-card glassmorphic-card">
+        
+        <!-- Celebration Crown / Rings Header -->
+        <div class="celebration-badge-wrap">
+          <div class="celebration-rings">💍✨💖</div>
+          <h2 class="celebration-title">
+            Yay! ❤️ You Made Me The Happiest Person in the World!
+          </h2>
+          <p class="celebration-tagline">
+            Our hands are held, our hearts are one, and the best adventures are yet to come.
+          </p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="inputDate">Display Date Label</label>
+          <input type="text" id="inputDate" maxlength="25" placeholder="e.g., 15 Dec 2026" />
+        </div>
+        <div class="form-group">
+          <label for="inputCaption">Polaroid Caption</label>
+          <input type="text" id="inputCaption" maxlength="60" placeholder="e.g., Forever Shining ✨" />
+        </div>
+      </div>
+
+        <!-- Live Love Counter: Counting up from right now! -->
+        <div class="timer-card glassmorphic-subcard">
+          <div class="timer-header">
+            <span class="timer-icon">⏳</span>
+            <span class="timer-title">Officially in Love For:</span>
+          </div>
+          
+          <div class="countdown-grid" id="love-counter">
+            <div class="count-box">
+              <span class="count-number" id="count-days">0</span>
+              <span class="count-label">Days</span>
+            </div>
+            <div class="count-separator">:</div>
+            <div class="count-box">
+              <span class="count-number" id="count-hours">00</span>
+              <span class="count-label">Hours</span>
+            </div>
+            <div class="count-separator">:</div>
+            <div class="count-box">
+              <span class="count-number" id="count-minutes">00</span>
+              <span class="count-label">Mins</span>
+            </div>
+            <div class="count-separator">:</div>
+            <div class="count-box">
+              <span class="count-number" id="count-seconds">00</span>
+              <span class="count-label">Secs</span>
+      <div class="form-group">
+        <label>Main Portrait Photo</label>
+        <div class="upload-dropzone" id="mainDropzone">
+          <input type="file" id="inputMainPhoto" accept="image/*" />
+          <div class="upload-info">
+            <span class="upload-icon">🖼️</span>
+            <div>
+              <strong>Click or drop a photo here</strong>
+              <p>Works with Polaroid, Arch, or 35mm Film frame</p>
+            </div>
+          </div>
+          <p class="timer-live-caption">...and counting every second with you forever! 💕</p>
+          <button type="button" class="btn-mini" id="removeMainPhotoBtn" hidden>Remove</button>
+        </div>
+      </div>
+
+        <!-- Actions -->
+        <div class="celebration-actions">
+          <button id="forever-btn" class="btn-forever">
+            <span>Forever Together ❤️</span>
+            <span class="btn-shine"></span>
+          </button>
+          <button id="replay-fireworks-btn" class="btn-secondary-romantic">
+            <span>More Fireworks! 🎆</span>
+          </button>
+      <div class="form-group">
+        <label>Extra Memory Photos (Up to 3)</label>
+        <div class="upload-dropzone upload-dropzone-sm">
+          <input type="file" id="inputExtraPhotos" accept="image/*" multiple />
+          <span>➕ Add extra Polaroid memories</span>
+        </div>
+        <div class="extra-thumbs" id="extraThumbs"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="inputMessage">Birthday Wish Message</label>
+        <textarea id="inputMessage" rows="3" maxlength="500" placeholder="Write your heartfelt birthday wish..."></textarea>
+      </div>
+    </div>
+
+  </main>
+      <div class="form-group">
+        <label for="inputSender">From (Your Name)</label>
+        <input type="text" id="inputSender" maxlength="50" placeholder="e.g., With love, Alina" />
+      </div>
+
+  <!-- ==============================================
+       LOVE LETTER / VOWS MODAL
+       ============================================== -->
+  <div id="letter-modal" class="letter-modal hidden">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="letter-container glassmorphic-card">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Letter">&times;</button>
+      
+      <div class="letter-paper">
+        <div class="wax-seal">❤️</div>
+        <h3 class="letter-title">A Promise For Tomorrow & Always</h3>
+        <div class="letter-body">
+          <p class="salutation">My Dearest Love,</p>
+          <p>
+            Saying "Yes" today is the most precious gift I could ever ask for. 
+            I promise to always listen when you speak, hold you tight when you're cold, celebrate your victories as my own, and stand by you through every storm.
+          </p>
+          <p>
+            I promise to make you laugh every single day, to be your biggest cheerleader, and to love you more with every sunrise that passes.
+          </p>
+          <p class="closing">Forever and ever,</p>
+          <p class="signature" id="signature-text">Yours Always ❤️</p>
+        </div>
+        <div class="letter-footer">
+          <button class="btn-glow-romantic btn-sm" id="seal-letter-btn">
+            <span>Keep in My Heart Forever 💌</span>
+      <div class="form-group">
+        <label for="inputScratchSecret">Secret Scratch-Off Gift Reward 🪙</label>
+        <input type="text" id="inputScratchSecret" maxlength="90" placeholder="e.g., Dinner & Dessert Treat on Me! 🍕🍦" />
+      </div>
+
+      <div class="form-group">
+        <label>3 Flip Card Notes 💌</label>
+        <input type="text" id="inputFlip0" maxlength="100" placeholder="Reason #1..." />
+        <input type="text" id="inputFlip1" maxlength="100" placeholder="Reason #2..." />
+        <input type="text" id="inputFlip2" maxlength="100" placeholder="Reason #3..." />
+      </div>
+
+      <div class="form-group">
+        <label>Celebration Theme</label>
+        <div class="theme-grid" id="themeGrid">
+          <button type="button" class="theme-chip active" data-theme="candlelight">
+            <span class="swatch swatch-candlelight"></span> Candlelight Rose
+          </button>
+          <button type="button" class="theme-chip" data-theme="midnight">
+            <span class="swatch swatch-midnight"></span> Midnight Gala (Fireworks Vibe)
+          </button>
+          <button type="button" class="theme-chip" data-theme="pastel">
+            <span class="swatch swatch-pastel"></span> Pastel Dream
+          </button>
+          <button type="button" class="theme-chip" data-theme="aesthetic">
+            <span class="swatch swatch-aesthetic"></span> Vintage Espresso (Trending)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==============================================
+       PERSONALIZE NAMES MODAL
+       ============================================== -->
+  <div id="customize-modal" class="customize-modal hidden">
+    <div class="modal-backdrop" id="cust-backdrop"></div>
+    <div class="customize-box glassmorphic-card">
+      <button class="modal-close-btn" id="cust-close-btn">&times;</button>
+      <h3 class="cust-title">Personalize Your Proposal 💖</h3>
+      <p class="cust-desc">Customize the names so your proposal feels tailored just for them!</p>
+      
+      <form id="customize-form" class="cust-form">
+        <div class="form-group">
+          <label for="input-recipient">Their Name / Sweet Nickname:</label>
+          <input type="text" id="input-recipient" placeholder="e.g. My Sunshine, Sarah, Alex..." maxlength="30" />
+        </div>
+        <div class="form-group">
+          <label for="input-sender">Your Name:</label>
+          <input type="text" id="input-sender" placeholder="e.g. Your Love, Monish, etc." maxlength="30" />
+      <div class="form-group">
+        <label for="inputCustomAudio">Custom Birthday Song (Optional MP3 / Audio)</label>
+        <div class="audio-upload-row">
+          <input type="file" id="inputCustomAudio" accept="audio/*" />
+          <button type="button" class="btn-mini" id="clearCustomAudioBtn" hidden>Use Default Song</button>
+        </div>
+        <div class="form-group">
+          <label>Proposal Question:</label>
+          <select id="select-role">
+            <option value="Girlfriend">Will You Be My Girlfriend? ❤️</option>
+            <option value="Boyfriend">Will You Be My Boyfriend? ❤️</option>
+            <option value="Valentine">Will You Be My Valentine? ❤️</option>
+            <option value="Partner">Will You Be My Partner in Crime? ❤️</option>
+          </select>
+        <p class="field-hint">Built-in "Happy Birthday" melody plays automatically with synced lyrics.</p>
+      </div>
+
+      <div class="drawer-divider"></div>
+
+      <div class="share-box">
+        <h3>Share This Birthday Surprise 🎁</h3>
+        <p>Download a standalone HTML file (includes photos + song) or copy a quick text-wish link.</p>
+        <div class="share-actions">
+          <button type="button" class="btn btn-primary" id="exportHtmlBtn">⬇️ Download Gift Card (.html)</button>
+          <button type="button" class="btn btn-soft" id="copyShareLinkBtn">🔗 Copy Wish Link (Text &amp; Theme)</button>
+          <button type="button" class="btn btn-soft" id="previewGiftBtn">🎁 Replay Gift Reveal</button>
+        </div>
+        <button type="submit" class="btn-glow-romantic btn-full">
+          <span>Save & Update Website ✨</span>
+        </button>
+      </form>
+        <button type="button" class="btn-link-danger" id="resetDefaultBtn">Reset Everything to Default</button>
+      </div>
+    </div>
+  </div>
+  </aside>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Audio Element for optional custom MP3, paired with our Web Audio synthesizer -->
+  <audio id="romantic-audio" loop preload="auto"></audio>
+
+  <!-- Script -->
+  <script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+import { getFirestore } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAgv_fKsEgD_tGttZgGlaShqCSWsGzAA7Y",
+  authDomain: "propose143.firebaseapp.com",
+  projectId: "propose143",
+  storageBucket: "propose143.firebasestorage.app",
+  messagingSenderId: "747419736560",
+  appId: "1:747419736560:web:46f1e38c0f86c849e1a535",
+  measurementId: "G-7WCS0QKLCH"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+window.firebaseDB = db;
+
+console.log("✅ Firebase Connected");
+window.dispatchEvent(new Event("firebaseReady"));
+</script>
+
+
+<footer>
+    <p>
+        <a href="about.html">About Us</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="contact.html">Contact Us</a>
+      <a href="terms.html">Terms & Conditions</a>
+    </p>
+
+    <p>
+        © 2026 Propose 143 ❤️ All Rights Reserved.
+    </p>
+</footer>
+  
+<script src="script.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
